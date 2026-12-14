@@ -1,0 +1,12 @@
+Endonesia (PlayStation 2) - English translation v1.0 - SHA-1 checksums
+
+The release download
+72ffff6cc4e76b892351023bd24f09a9a08f434b  Endonesia-EN-v1.0.zip
+
+Files inside the zip
+c310a9347a0011a55076b8496ac48898cd9fec45  Endonesia-EN-v1.0.xdelta
+ba6d9cac3329ac908ae26cb074d2a96695afe0a2  Endonesia (English).cue
+
+Your disc image
+380f42e157bcf388816a30bdf3e6ad0695a2c206  Endonesia (Japan).bin before patching  (374,029,152 bytes)
+7e7f80c8d18c1bd38dc13e896dd47cdf4736a49e  Endonesia (English).bin after patching with Endonesia-EN-v1.0.xdelta  (374,029,152 bytes)
