@@ -71,10 +71,10 @@ game is written on screen. Nothing spoken needs translating.
 | | |
 |---|---|
 | ![The god speaks, with a Reference Note](screenshots/02_god_dialogue.png) | ![Saya's letter to her mother](screenshots/03_saya.png) |
-| ![The Endonesia logo in the opening](screenshots/04_logo.png) | ![The Mandala of freed gods](screenshots/05_mandala.png) |
-| ![Voices in the dark, A child this small has emo?](screenshots/06_opening.png) | ![The first emo, Hungry](screenshots/07_hungry.png) |
-| ![An item, the Doggy Mushroom](screenshots/08_item.png) | ![Entering the hero's name](screenshots/09_name_entry.png) |
-| ![Exploring the island](screenshots/10_island.png) |    |
+| ![The Endonesia logo in the opening](screenshots/04_logo.png) | ![The natives find the boy asleep](screenshots/05_natives.png) |
+| ![The first emo, Hungry](screenshots/06_hungry.png) | ![Hungry at work on the Mushroom Dog](screenshots/07_mushroom_dog.png) |
+| ![Entering the hero's name](screenshots/08_name_entry.png) | ![Exploring the island](screenshots/09_island.png) |
+| ![The pond](screenshots/10_pond.png) |    |
 
 ## How to Patch
 
