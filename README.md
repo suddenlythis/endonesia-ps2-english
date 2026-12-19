@@ -70,11 +70,11 @@ game is written on screen. Nothing spoken needs translating.
 
 | | |
 |---|---|
-| ![The god speaks, with a Reference Note](screenshots/02_god_dialogue.png) | ![Saya's letter to her mother](screenshots/03_saya.png) |
-| ![The Endonesia logo in the opening](screenshots/04_logo.png) | ![The natives find the boy asleep](screenshots/05_natives.png) |
-| ![The first emo, Hungry](screenshots/06_hungry.png) | ![Hungry at work on the Mushroom Dog](screenshots/07_mushroom_dog.png) |
-| ![Entering the hero's name](screenshots/08_name_entry.png) | ![Exploring the island](screenshots/09_island.png) |
-| ![The pond](screenshots/10_pond.png) |    |
+| ![The boy gets on the swing, which starts the game](screenshots/02_swing.png) | ![The God of Names speaks, with a Reference Note about his name](screenshots/03_god_dialogue.png) |
+| ![Saya's letter to her mother](screenshots/04_saya.png) | ![The Endonesia logo in the opening](screenshots/05_logo.png) |
+| ![The natives find the boy asleep](screenshots/06_natives.png) | ![The first emo, Hungry](screenshots/07_hungry.png) |
+| ![Hungry at work on the Mushroom Dog](screenshots/08_mushroom_dog.png) | ![Entering the hero's name](screenshots/09_name_entry.png) |
+| ![Exploring the island](screenshots/10_island.png) | ![The pond](screenshots/11_pond.png) |
 
 ## How to Patch
 
