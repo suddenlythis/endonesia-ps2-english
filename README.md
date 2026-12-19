@@ -18,7 +18,7 @@ to do, and he is the only one who knows it.
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
-  <img src="screenshots/01_title.png" alt="Title screen">
+  <img src="screenshots/01_title.webp" alt="Title screen">
 </p>
 
 ## Progress
