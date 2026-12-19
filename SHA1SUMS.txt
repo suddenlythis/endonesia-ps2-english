@@ -1,7 +1,7 @@
 Endonesia (PlayStation 2) - English translation v1.0 - SHA-1 checksums
 
 The release download
-72ffff6cc4e76b892351023bd24f09a9a08f434b  Endonesia-EN-v1.0.zip
+6c8d3fba219a8c7314f417982ab1ea3d0d8de671  Endonesia-EN-v1.0.zip
 
 Files inside the zip
 c310a9347a0011a55076b8496ac48898cd9fec45  Endonesia-EN-v1.0.xdelta
