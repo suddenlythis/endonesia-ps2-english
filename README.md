@@ -5,7 +5,7 @@ It contains only the changes to the game's disc image, not the game. You need yo
 of **Endonesia (Japan)** (SLPM-62047, one CD), the Redump version.
 
 Endonesia is a game about a boy on a strange island, from Vanpool, a studio of former Love-de-Lic
-staff, in the family of the video games Moon and UFO. There are no battles and no experience points.
+staff, in the family of the video games 'moon' and 'UFO'. There are no battles and no experience points.
 You watch the islanders, animals and plants, learn when and where things happen, and use the boy's
 power, emo, to free the gods who have been turned to stone.
 
