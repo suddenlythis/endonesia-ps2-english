@@ -75,6 +75,7 @@ game is written on screen. Nothing spoken needs translating.
 | ![The natives find the boy asleep](screenshots/06_natives.png) | ![The first emo, Hungry](screenshots/07_hungry.png) |
 | ![Hungry at work on the Mushroom Dog](screenshots/08_mushroom_dog.png) | ![Entering the hero's name](screenshots/09_name_entry.png) |
 | ![Exploring the island](screenshots/10_island.png) | ![The pond](screenshots/11_pond.png) |
+| ![An item, the Doggy Mushroom](screenshots/12_item.png) |    |
 
 ## How to Patch
 
